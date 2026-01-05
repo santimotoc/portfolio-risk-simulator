@@ -1,0 +1,24 @@
+# Monte Carlo Portfolio Risk Simulator Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core numerical computing
+numpy>=1.24.0
+
+# Data manipulation and analysis
+pandas>=2.0.0
+
+# Statistical distributions and functions
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Stock data fetching
+yfinance>=0.2.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional: Progress bars for long simulations
+tqdm>=4.65.0

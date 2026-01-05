@@ -1,0 +1,3 @@
+Distribution,Mean Return,Volatility,VaR (95%),CVaR (95%),Max Drawdown,Sharpe Ratio,Sortino Ratio,P(Loss),Skewness,Kurtosis
+Normal,942.27%,1437.22%,"$-2,312","$1,389",50.76%,0.20,30.70,3.1%,8.27,176.25
+Student_T,944.33%,1581.05%,"$-1,591","$1,759",50.77%,0.18,29.58,3.6%,13.55,454.78
